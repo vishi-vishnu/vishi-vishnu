@@ -117,7 +117,7 @@ Fully responsive travel landing page with GSAP ScrollTrigger animations and a mo
 
 | Role | Company | When |
 | --- | --- | --- |
-| **Full Stack Engineer** | Inthera Consulting Group | Jan 2026 - Present |
+| **Full Stack Engineer** | Inthera Consulting Group | Jan 2026 - Nov 2026 |
 | **DevOps Intern** | Inthera Consulting Group | Oct 2025 - Dec 2025 |
 | **B.E. Electronics & Communication** | K.L.N College of Engineering | 2021 - 2025 |
 
